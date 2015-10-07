@@ -5,7 +5,7 @@ The concept with the auction application is to simplify and automate the auction
 
 ## Public Screen
 The public screen and also the main screen is used as an information container. The main screen should preferably be showed on a big such as a projector. The main screen will show information about the object that is currently being put for sale. What kind of type of object, 
-![Jesper Hansen]()
+
 ## Android Application 
 
    
