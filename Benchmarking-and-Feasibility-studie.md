@@ -8,9 +8,8 @@ As a result, we went through the Firebase documentation for Android and saw what
 
 ### Strengths
 
-Since many bidding apps are already available, there would not be a big challenge to reproduce the logic and apply in our concept. We come from different programming background, either java programming or web programming but we all know the basics Android programming for this purpose. Moreover, the fact that we will add a second screen for monitoring the bid process, 
+Since many bidding apps are already available, there would not be a big challenge to reproduce the logic and apply in our concept. We come from different programming background, either java programming or web programming but we all know the basics Android programming for this purpose. 
 
-From an open source project called BidHud, we 
  
 ### Potential weakness 
 
@@ -19,7 +18,7 @@ From an open source project called BidHud, we
 
 * Android
 
-Our apps will be developed with Android based on Java. 
+Our apps will be developed with Android based on Java. We decided on trying to merge Bidhub app Android, a GitHub open source project repository, with AuctionApp as a bulk of our Android application. 
 
 * Java Swing 
 
