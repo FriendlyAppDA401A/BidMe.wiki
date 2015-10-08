@@ -9,7 +9,7 @@ As a result, we went through the Firebase documentation for Android and saw what
 ### Strengths
 
 Since many bidding apps are already available, there would not be a big challenge to reproduce the logic and apply in our concept. We come from different programming background, either java programming or web programming but we all know the basics Android programming for this purpose. 
-
+We decided on trying to merge Bidhub app Android, a GitHub open source project repository, with AuctionApp as a bulk of our Android application. 
  
 ### Potential weakness 
 
@@ -18,9 +18,11 @@ Since many bidding apps are already available, there would not be a big challeng
 
 * Android
 
-Our apps will be developed with Android based on Java. We decided on trying to merge Bidhub app Android, a GitHub open source project repository, with AuctionApp as a bulk of our Android application. 
-
+Our apps will be developed with Android based on Java. Furthermore, we aim to restrict the bidding area in order to preventing people to bid if they are not present in the room. We could get inspired on our previous Treasure Hunt assignement that we did during the Android course to reproduce this feature.  
+  
 * Java Swing 
+
+Regardless to the main screen, we thought it could be more interesting to develop the interface with Java thanks to the library Swing. 
 
 * Webpage 
 
