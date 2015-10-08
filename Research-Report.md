@@ -1,7 +1,7 @@
 # Introduction BidMe
 BidMe is an app created as an alternate way of auctioning items on a set location. The basic idea is that you take a picture of the item you want to auction, describe it and set a price. The information is stored in a database and the item will be displayed on the screen with the picture, description, price and a timer. Other people attending the auction can use the app to bid on this item by setting a new price and hit a button saying "Place bid!" or similar!
 # Similar applications
-When the decision was made to create an auctioning application we wanted to see what others had come up with. A google search revealed we were not alone making auctioning application and we had a lot of different apps to look at. Some of them are the ones we know very well, such as Ebay and Tradera. But there were many other solutions with great approaches to solving unique problems.
+When the decision was made to create an auctioning application we wanted to see what others had come up with. A google search revealed we were not alone making auctioning application and we had a lot of different apps to look at. Some of them are the ones we know very well, such as Ebay and Tradera. There were many other applications who were similar to our approach, such as these two:
 
 Handbid is an application created to support fundraising events. They have made an application for people that host fundraisers. The solution for them was to make the auctions available for the whole online community by making it possible to bid through an app, to generate more money. In general a fundraiser would be a local event, but they made it available online and got a much broader audience (Handbid, 2015).
 
