@@ -33,7 +33,7 @@ Afterwards, we did a bit of benchmarking and we researched others equivalent and
 Here we want to connect people in a physically place directly after the bidding.  
 Nevertheless, we found some patterns which matched with our concept even if the whole bidding activity happens through the phone. 
 
-****Android : 
+**** Android : 
 * Live Auctions
 * Ebay
 * Tophatter: Fashion Shopping
