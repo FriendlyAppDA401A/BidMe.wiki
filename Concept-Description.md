@@ -10,6 +10,7 @@ The concept with the auction application is to simplify and automate the auction
 The public screen and also the main screen is used as an information container. The main screen should preferably be showed on a big such as a projector. The main screen will show information about the object that is currently being put for sale. Such as what kind of object it is, who is the seller, description of the item, starting price. In the center of the main screen we will show a picture of the item such as an cover of book or movie. Below the picture information about the highest bid and a clock ticking down towards zero. The screen will also show a bid history of all the bids on that particular item. ![Main Screen](https://github.com/FriendlyAppDA401A/AuctionApp/blob/master/images/mainScreen.jpg)
 
 ## Android Application 
+![Android Screen](https://github.com/FriendlyAppDA401A/AuctionApp/blob/master/images/phoneGUI.jpg)
 
    
 
