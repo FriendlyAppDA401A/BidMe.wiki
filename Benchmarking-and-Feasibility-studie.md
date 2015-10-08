@@ -14,18 +14,21 @@ We decided on trying to merge Bidhub app Android, a GitHub open source project r
 ### Potential weakness 
 
 
+
 ### Technical Resources 
 
 * Android
 
-Our apps will be developed with Android based on Java. Furthermore, we aim to restrict the bidding area in order to preventing people to bid if they are not present in the room. We could get inspired on our previous Treasure Hunt assignement that we did during the Android course to reproduce this feature.  
+Our apps will be developed with Android based on Java. Furthermore, we aim to restrict the bidding area in order to preventing people to bid if they are not present in the room. We could get inspired on our previous Treasure Hunt assignment that we did during the Android course to reproduce this feature.  
   
 * Java Swing 
 
-Regardless to the main screen, we thought it could be more interesting to develop the interface with Java thanks to the library Swing. 
+Regardless to the main screen, we thought that could be more interesting to develop the interface with Java thanks to the library Swing because we will be able to apply our knowledge learned in the course. Our idea is to display the bid activity on the main screen with an image, a title, a description, a timer and a bid historical so that the users can be focused on their phone with different buttons with the bid values. 
 
 * Webpage 
 
+We are also thinking about developing a webpage in parallel because that would make easier to deploy our AuctionApp on different public screen without any setting it up. After reading up the Firebase documentation, that could be implemented with the javascript to display the data in the dynamic way. 
+ 
 ## Benchmarking
 
 ## Sources
