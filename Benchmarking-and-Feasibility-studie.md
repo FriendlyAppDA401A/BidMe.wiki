@@ -1,4 +1,3 @@
-# Benchmarking and Feasibility studie  
 ## Feasibility study
 ### Introduction
 
@@ -13,7 +12,7 @@ We decided on trying to merge Bidhub app Android, a GitHub open source project r
  
 ### Potential weakness 
 
-
+Our main potential problem would be to handle the bid conflicts when two people bid in the same time but one of them bid more and the other person think he would bid on the orignal price but because of the latency between the client and the server could actually make him to bid on the new price. Thus, we will have to figure out how we could manage to implement the latency that keeps everything under control. 
 
 ### Technical Resources 
 
@@ -30,6 +29,7 @@ Regardless to the main screen, we thought that could be more interesting to deve
 We are also thinking about developing a webpage in parallel because that would make easier to deploy our AuctionApp on different public screen without any setting it up. After reading up the Firebase documentation, that could be implemented with the javascript to display the data in the dynamic way. 
  
 ## Benchmarking
+
 
 ## Sources
 
