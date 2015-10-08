@@ -6,8 +6,7 @@ As a result, we went through the Firebase documentation for Android and saw what
 
 ### Strengths
 
-Since many bidding apps are already available, there would not be a big challenge to reproduce the logic and apply in our concept. We come from different programming background, either java programming or web programming but we all know the basics Android programming for this purpose. 
-We decided on trying to merge Bidhub app Android, a GitHub open source project repository, with AuctionApp as a bulk of our Android application. 
+Since many bidding apps are already available, there would not be a big challenge to reproduce the logic and apply in our concept. We come from different programming background, either java programming or web programming but we all know the basics Android programming for this purpose.  
  
 ### Potential weakness 
 
@@ -33,7 +32,7 @@ Afterwards, we did a bit of benchmarking and we researched others equivalent and
 Here we want to connect people in a physically place directly after the bidding.  
 Nevertheless, we found some patterns which matched with our concept even if the whole bidding activity happens through the phone. 
 
-**** Android : 
+**** Android ****: 
 * Live Auctions
 * Ebay
 * Tophatter: Fashion Shopping
