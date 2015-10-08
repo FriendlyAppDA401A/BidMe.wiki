@@ -11,7 +11,7 @@ We decided on trying to merge Bidhub app Android, a GitHub open source project r
  
 ### Potential weakness 
 
-Our main potential problem would be to handle the bid conflicts when two people bid in the same time but one of them bid more and the other person think he would bid on the orignal price but because of the latency between the client and the server could actually make him to bid on the new price. Thus, we will have to figure out how we could manage to implement the latency that keeps everything under control. 
+Our main potential problem would be to handle the bid conflicts when two people bid in the same time but one of them bid more and the other person think he would bid on the orignal price but because of the latency between the client and the server could actually make him to bid on the new price. Thus, we will have to figure out how we could manage to implement the latency that keeps everything under control. Another potential problem would be that a bidder losses the internet connection on their phone and will not be able to add more bids. We don't take responsibility for the users private phone. So the winning bid on the main screen is the winner, **that's it**.
 
 ### Technical Resources 
 
