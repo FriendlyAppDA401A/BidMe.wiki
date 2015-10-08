@@ -38,9 +38,4 @@ Nevertheless, we found some patterns which matched with our concept even if the 
 * Ebay
 * Tophatter: Fashion Shopping
 * GunBroker
-* BidHub
 * TradeMe
-
-## Sources
-
-https://github.com/HubSpot/BidHub-Android an open source project which show us how can we handle the bidding logic on Android.
