@@ -12,7 +12,7 @@ Below is an concept picture of how the app can look (not final) ![Main Screen](h
 
 ### Android Application 
 The Android application will contain several fragments. When the user starts up the application a login GUI is presented where the user add themselves to the bidding room. The main GUI can the user choose to add an item to the auction or choose to bid to a current item. Below is an concept image of the bidding GUI. The user shows a clock counting down and the current price for the item. The user have have the choice to increase and decrease the bid and also confirm the bid.
-![Android Screen](https://github.com/FriendlyAppDA401A/AuctionApp/blob/master/images/phoneGUI.jpg)
+![Android Screen](https://github.com/FriendlyAppDA401A/BidMe/blob/master/images/highestBid.jpg)
+![Android GUI for adding item](https://github.com/FriendlyAppDA401A/BidMe/blob/master/images/addItem.jpg)
 
    
-
